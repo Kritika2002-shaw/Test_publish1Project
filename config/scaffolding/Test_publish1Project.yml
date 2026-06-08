@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: Test_publish1Project
+  gitServerName: kritika
+  gitUrl: https://github.com/Kritika2002-shaw
+  gitUsername: Kritika2002-shaw
+  gitBranch: main
